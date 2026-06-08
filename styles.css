@@ -38,7 +38,8 @@ a:hover { color: #ffceff; }
     cursor: crosshair;
     text-align: center;
     margin: auto;
-    margin-top: 367px;
+    margin-top: 19%;
+    /* margin-top: 367px; */
     display: flex;
     gap: 5px;
     width: fit-content;
@@ -69,6 +70,7 @@ a:hover { color: #ffceff; }
 }
 
 #main-links {
+    overflow-wrap: anywhere;
     text-align: center;
     display: flex;
     gap: 10px;
